@@ -4,7 +4,7 @@
 
 a) Rafał Pingot
 b) Piotr Beczyński
-c) Maciej Sobolowski
+c) Maciej Sobolewski
 d) Joanna Malińska
 e) Prusiewicz Patryk
 
@@ -12,11 +12,11 @@ e) Prusiewicz Patryk
 
 3.11 5.11 Faza 2: Przyrost części wspólnej | Prusiewicz Patryk
 
-17.11 19.11 Faza 3: Prezentacja funkcjonalnośc |  Maciej Sobolowski
+17.11 19.11 Faza 3: Prezentacja funkcjonalnośc |  Maciej Sobolewski
 
 1.12 3.12 Faza 4: Prezentacja funkcjonalności |  Rafał Pingot
 
-8.12 10.12 Faza 5: Prezentacja funkcjonalności | Maciej Sobolowski
+8.12 10.12 Faza 5: Prezentacja funkcjonalności | Maciej Sobolewski
 
 22.12 7.01 Faza 6: Prezentacja funkcjonalności | Piotr Beczyński
 
