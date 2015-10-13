@@ -1,9 +1,13 @@
+## Virtual Environment
+**Ważna sprawa.** W skrócie, środowisko wirtualne dba, byśmy w danym projekcie korzystali z określonych wersji oprogramowania z których korzysta reszta grupy. Jeśli na komputerze zainstalowanego mamy np.: Pythona w wersji 3, a projekt zespołowy korzysta z Pythona w wersji 2.7 wystarczy założyć środowisko wirtualne korzystające z wersji 2.7 odnoszące się tylko do naszego projektu. Dzisiaj bez tego raczej się nie kodzi - chyba, że ustalimy, że cały kod piszemy wyłącznie na spotkaniach na jednym/dwóch laptopach lub wszyscy zainstalują wszystko na świeżo. Opis instalacji virtualenv na Windowsie znalazłem [TUTAJ](http://www.tylerbutler.com/2012/05/how-to-install-python-pip-and-virtualenv-on-windows-with-powershell/).  
+W projekcie korzystać będziemy z Pythona w wersji 2.7 i Django 1.6.1.
+
 ## Python
 [Code Academy](https://www.codecademy.com/tracks/python)  
 Prosty, przyjemny, interaktywny. 
 
 [Zanurkuj w Pythonie](https://pl.wikibooks.org/wiki/Zanurkuj_w_Pythonie)  
-Praktycznie to samo co w poprzednim, tylko w książkowej formie. Zawiera również **instrukcję instalacji** Pythona na komputerze. Tak naprawdę do projektu potrzebna nam będzie jedynie wiedza z pierwszych 5 działów, pomijając introspekcję.
+Praktycznie to samo co w poprzednim, tylko w książkowej formie. Tak naprawdę do projektu potrzebna nam będzie jedynie wiedza z pierwszych 5 działów, pomijając introspekcję.
 
 [Mirek uczy](http://www.wykop.pl/ramka/2206920/mirek-uczy-jak-programowac-w-pythonie/)  
 Taki bonus, na wypadek gdyby ktoś się na tego gada napalił. Świetny spis książek, przydatnych nie tylko w Pythonie, ale w programowaniu w ogóle (wzorce obiektowe itd.).
