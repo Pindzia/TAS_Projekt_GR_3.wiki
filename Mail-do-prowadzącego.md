@@ -1,12 +1,12 @@
 1) https://github.com/Pindzia/TAS_Projekt_GR_3.git
 
 2)
-
-a) Rafał Pingot
-b) Piotr Beczyński
-c) Maciej Sobolewski
-d) Joanna Malińska
-e) Prusiewicz Patryk
+  
+a) Rafał Pingot  
+b) Piotr Beczyński  
+c) Maciej Sobolewski  
+d) Joanna Malińska  
+e) Prusiewicz Patryk  
 
 20.10 22.10 Faza 1: Przyrost części wspólnej | Joanna Malińska
 
