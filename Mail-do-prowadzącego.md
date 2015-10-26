@@ -7,10 +7,11 @@ b) Piotr Beczyński
 c) Maciej Sobolewski  
 d) Joanna Malińska  
 e) Prusiewicz Patryk  
+f) Marcin Jadwiszczak
 
 20.10 22.10 Faza 1: Przyrost części wspólnej | Joanna Malińska
 
-3.11 5.11 Faza 2: Przyrost części wspólnej | Prusiewicz Patryk
+3.11 5.11 Faza 2: Przyrost części wspólnej | Marcin Jadwiszczak
 
 17.11 19.11 Faza 3: Prezentacja funkcjonalnośc |  Maciej Sobolewski
 
