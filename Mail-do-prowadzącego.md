@@ -11,9 +11,9 @@ f) Marcin Jadwiszczak
 
 20.10 22.10 Faza 1: Przyrost części wspólnej | Joanna Malińska
 
-3.11 5.11 Faza 2: Przyrost części wspólnej | Marcin Jadwiszczak
+3.11 5.11 Faza 2: Przyrost części wspólnej | Maciej Sobolewski
 
-17.11 19.11 Faza 3: Prezentacja funkcjonalnośc |  Maciej Sobolewski
+17.11 19.11 Faza 3: Prezentacja funkcjonalnośc |  Marcin Jadwiszczak
 
 1.12 3.12 Faza 4: Prezentacja funkcjonalności |  Rafał Pingot
 
